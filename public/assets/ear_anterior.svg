@@ -1,0 +1,433 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1400" fill="none">
+  <defs>
+    <!-- Paleta anatômica extraída diretamente da referência clínica (Vista Lateral — Orelha Direita) -->
+    <linearGradient id="auricleSkinBase" x1="120" y1="160" x2="840" y2="1240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde2c6" />
+      <stop offset="48%" stop-color="#fcd6b8" />
+      <stop offset="100%" stop-color="#fbcda9" />
+    </linearGradient>
+
+    <linearGradient id="preAuricularFade" x1="680" y1="680" x2="945" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fcd5b6" stop-opacity="1" />
+      <stop offset="76%" stop-color="#fdd9bc" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#fee4ce" stop-opacity="0.82" />
+    </linearGradient>
+
+    <linearGradient id="scaphaBasinGrad" x1="175" y1="260" x2="465" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f3b692" />
+      <stop offset="52%" stop-color="#f6c2a1" />
+      <stop offset="100%" stop-color="#f9cba9" />
+    </linearGradient>
+
+    <linearGradient id="helixOverhangShadow" x1="165" y1="250" x2="355" y2="980" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#dd8b66" stop-opacity="0.92" />
+      <stop offset="55%" stop-color="#df8f6b" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#e39673" stop-opacity="0.85" />
+    </linearGradient>
+
+    <linearGradient id="fossaTriangularGrad" x1="560" y1="290" x2="415" y2="545" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eb9f7b" />
+      <stop offset="58%" stop-color="#f4bd9b" />
+      <stop offset="100%" stop-color="#fad2b4" />
+    </linearGradient>
+
+    <linearGradient id="cymbaConchaeGrad" x1="605" y1="465" x2="410" y2="665" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#db8661" />
+      <stop offset="46%" stop-color="#eeaa87" />
+      <stop offset="100%" stop-color="#fbd0b1" />
+    </linearGradient>
+
+    <radialGradient id="cavumConchaeGrad" cx="485" cy="805" r="225" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fed7ba" />
+      <stop offset="68%" stop-color="#fbc8a6" />
+      <stop offset="100%" stop-color="#eea582" />
+    </radialGradient>
+
+    <linearGradient id="meatusDepthGrad" x1="745" y1="785" x2="625" y2="795" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a85d40" />
+      <stop offset="48%" stop-color="#c37455" />
+      <stop offset="85%" stop-color="#e59e7d" />
+      <stop offset="100%" stop-color="#fbc9a7" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="antihelixRidgeLight" x1="455" y1="295" x2="310" y2="915" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffe7d2" stop-opacity="0.92" />
+      <stop offset="55%" stop-color="#ffe9d6" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#fed8bc" stop-opacity="0.65" />
+    </linearGradient>
+  </defs>
+
+  <!-- 1. Sombra retro-helicina superior (inserção ântero-superior da hélice na têmpora) -->
+  <path
+    id="zone-anterior-insertion-shadow"
+    d="M 552 198
+       C 618 205, 668 232, 706 270
+       C 695 284, 686 292, 676 296
+       C 632 258, 588 224, 542 202 Z"
+    fill="#eba484"
+  />
+
+  <!-- 2. Sombra sub-lobular inferior direita (inserção inferior do lóbulo) -->
+  <path
+    id="zone-sublobular-shadow"
+    d="M 702 1259
+       C 786 1258, 852 1232, 888 1178
+       C 902 1156, 912 1128, 918 1098
+       C 892 1112, 868 1118, 854 1122
+       C 822 1212, 762 1254, 702 1259 Z"
+    fill="#eba383"
+  />
+
+  <!-- 3. Silhueta Anatômica Principal da Orelha Direita + Transição Pré-Auricular Suave -->
+  <path
+    id="zone-auricle-base"
+    d="M 556 199
+       C 678 212, 792 272, 836 378
+       C 864 446, 852 548, 862 648
+       C 872 748, 916 868, 936 988
+       C 946 1052, 932 1125, 888 1178
+       C 852 1222, 772 1260, 674 1260
+       C 596 1260, 518 1228, 424 1176
+       C 312 1114, 232 1044, 174 958
+       C 116 872, 94 780, 86 688
+       C 80 612, 78 538, 66 474
+       C 56 418, 52 368, 70 324
+       C 108 232, 228 143, 372 143
+       C 446 143, 506 168, 556 199 Z"
+    fill="url(#auricleSkinBase)"
+  />
+
+  <!-- Volume sutil da transição pré-auricular e lóbulo anterior -->
+  <path
+    d="M 678 292
+       C 738 355, 768 465, 760 585
+       C 752 678, 795 790, 818 920
+       C 838 1032, 804 1168, 715 1245
+       C 788 1240, 832 1192, 854 1122
+       C 898 1152, 944 1085, 936 988
+       C 916 868, 872 748, 862 648
+       C 852 548, 864 446, 836 378
+       C 796 282, 702 225, 598 206 Z"
+    fill="url(#preAuricularFade)"
+    opacity="0.72"
+  />
+
+  <!-- Sombra suave de modelagem no lóbulo inferior -->
+  <path
+    d="M 555 1045
+       C 595 1068, 608 1132, 578 1192
+       C 638 1222, 738 1218, 798 1148
+       C 832 1108, 845 1038, 812 978
+       C 778 1018, 712 1038, 638 1028
+       C 598 1022, 574 1032, 555 1045 Z"
+    fill="#f5be9d"
+    opacity="0.48"
+  />
+
+  <!-- 4. Bacia Interna da Escafa, Antélice Superior e Fossa Triangular -->
+  <path
+    id="zone-scapha-antihelix-basin"
+    d="M 485 696
+       C 538 696, 588 655, 608 585
+       C 622 532, 622 470, 618 415
+       C 614 338, 545 248, 412 248
+       C 316 248, 232 294, 208 358
+       C 205 382, 204 408, 186 434
+       C 168 458, 158 480, 162 514
+       C 168 566, 188 632, 188 700
+       C 188 778, 212 868, 265 950
+       C 312 1022, 375 1068, 442 1068
+       C 476 1068, 488 1042, 468 1018
+       C 392 965, 326 882, 312 782
+       C 304 705, 332 638, 392 588
+       C 452 532, 545 486, 620 446 Z"
+    fill="url(#scaphaBasinGrad)"
+  />
+
+  <!-- 5. Depressão da Fossa Triangular (entre Ramo Superior, Ramo Inferior e Hélice) -->
+  <path
+    id="zone-fossa-triangular"
+    d="M 468 272
+       C 548 282, 612 345, 618 418
+       C 619 428, 620 438, 620 446
+       C 542 486, 456 528, 382 568
+       C 424 495, 468 408, 476 322
+       C 478 298, 474 282, 468 272 Z"
+    fill="url(#fossaTriangularGrad)"
+  />
+
+  <!-- Vinco anatômico oblíquo interno da Fossa Triangular -->
+  <path
+    d="M 412 538
+       C 478 485, 552 432, 608 388
+       C 612 405, 614 420, 612 432
+       C 548 468, 478 506, 412 538 Z"
+    fill="#e89b77"
+    opacity="0.46"
+  />
+
+  <!-- 6. Relevo Esculpido em Y da Antélice (Corpo + Ramo Superior + Ramo Inferior) -->
+  <path
+    id="zone-antihelix-relief"
+    d="M 438 278
+       C 468 286, 480 328, 464 388
+       C 448 448, 408 518, 368 568
+       C 445 516, 535 472, 616 436
+       C 618 442, 619 445, 620 446
+       C 542 488, 448 535, 386 592
+       C 326 648, 304 714, 308 786
+       C 312 858, 352 930, 422 962
+       C 464 980, 512 968, 562 972
+       C 596 975, 616 992, 646 996
+       C 608 1018, 554 1016, 492 1002
+       C 392 982, 314 908, 278 808
+       C 252 735, 258 648, 294 568
+       C 332 482, 386 365, 418 294
+       C 425 280, 431 276, 438 278 Z"
+    fill="url(#antihelixRidgeLight)"
+  />
+
+  <!-- Sombra suave entre Escafa e encosta externa da Antélice -->
+  <path
+    d="M 385 282
+       C 335 362, 282 478, 256 588
+       C 232 692, 246 805, 302 908
+       C 262 852, 228 768, 222 682
+       C 216 588, 238 468, 286 368
+       C 316 308, 352 284, 385 282 Z"
+    fill="#ecaa86"
+    opacity="0.45"
+  />
+
+  <!-- 7. Sombra Projetada pela Borda Enrolada da Hélice (Escafa + Cauda da Hélice + Teto da Fossa) -->
+  <path
+    id="zone-helix-overhang-shadow"
+    d="M 618 432
+       C 616 346, 545 248, 412 248
+       C 316 248, 232 294, 208 358
+       C 205 382, 204 408, 186 434
+       C 168 458, 158 480, 162 514
+       C 168 566, 188 632, 188 700
+       C 188 778, 212 868, 265 950
+       C 312 1022, 378 1072, 446 1072
+       C 462 1072, 472 1058, 458 1046
+       C 392 1018, 334 968, 294 898
+       C 246 815, 224 738, 220 662
+       C 216 588, 198 525, 204 482
+       C 208 452, 228 424, 234 388
+       C 242 338, 322 278, 416 276
+       C 528 274, 594 348, 598 428 Z"
+    fill="url(#helixOverhangShadow)"
+  />
+
+  <!-- 8. Concha da Orelha (Cimba da Concha + Cavidade da Concha) -->
+  <path
+    id="zone-cavum-conchae"
+    d="M 620 446
+       C 545 486, 452 532, 392 588
+       C 332 645, 308 712, 312 782
+       C 316 855, 355 928, 422 958
+       C 462 975, 505 962, 550 964
+       C 592 966, 618 986, 662 988
+       C 722 990, 766 958, 764 908
+       C 762 872, 738 852, 716 822
+       C 696 794, 682 752, 684 705
+       C 686 672, 676 655, 660 656
+       C 635 658, 612 678, 595 662
+       C 614 612, 624 528, 620 446 Z"
+    fill="url(#cavumConchaeGrad)"
+  />
+
+  <!-- Sombra profunda da Cimba da Concha (sob o Ramo Inferior da Antélice e atrás do Ramo da Hélice) -->
+  <path
+    id="zone-cymba-conchae"
+    d="M 620 446
+       C 545 486, 452 532, 392 588
+       C 356 622, 334 658, 324 696
+       C 358 648, 412 608, 472 588
+       C 518 572, 548 585, 542 632
+       C 536 668, 508 690, 472 698
+       C 534 702, 588 662, 608 588
+       C 620 542, 622 490, 620 446 Z"
+    fill="url(#cymbaConchaeGrad)"
+  />
+
+  <!-- Sombra da parede medial da Antélice e Incisura Intertrágica dentro da Concha -->
+  <path
+    d="M 392 588
+       C 332 645, 308 712, 312 782
+       C 316 855, 355 928, 422 958
+       C 462 975, 505 962, 550 964
+       C 592 966, 618 986, 662 988
+       C 722 990, 766 958, 764 908
+       C 748 938, 708 958, 662 956
+       C 618 954, 590 938, 548 938
+       C 502 938, 464 946, 430 932
+       C 374 908, 344 846, 340 778
+       C 336 710, 356 645, 408 595 Z"
+    fill="#e3946f"
+    opacity="0.72"
+  />
+
+  <!-- 9. Ramo da Hélice (Raiz da Hélice entrando obliquamente na Concha) -->
+  <path
+    id="zone-helix-crus"
+    d="M 618 432
+       C 624 510, 616 592, 592 642
+       C 568 688, 518 708, 465 698
+       C 442 694, 444 662, 474 652
+       C 526 635, 566 588, 582 518
+       C 592 475, 604 445, 618 432 Z"
+    fill="#fdd5b7"
+  />
+
+  <!-- 10. Poro Acústico Externo (sombra escura em crescente sob o Trago) -->
+  <path
+    id="zone-acoustic-meatus"
+    d="M 660 656
+       C 676 655, 686 672, 684 705
+       C 682 752, 696 794, 716 822
+       C 738 852, 762 872, 764 908
+       C 724 912, 684 878, 662 828
+       C 640 778, 634 712, 646 674
+       C 650 662, 655 657, 660 656 Z"
+    fill="url(#meatusDepthGrad)"
+  />
+
+  <!-- Núcleo mais escuro do Poro Acústico Externo encostado na parede interna do Trago -->
+  <path
+    d="M 664 660
+       C 678 662, 685 678, 684 708
+       C 682 754, 696 795, 718 824
+       C 736 848, 756 866, 761 892
+       C 732 886, 704 858, 684 818
+       C 662 774, 652 712, 664 660 Z"
+    fill="#b36749"
+    opacity="0.88"
+  />
+
+  <!-- 11. Brilhos Especulares Anatômicos (Hélice, Antélice, Antitrago, Trago e Lóbulo) -->
+  <!-- Brilho superior e lateral da Hélice -->
+  <path
+    d="M 485 186
+       C 392 162, 268 182, 178 248
+       C 122 288, 92 342, 88 398
+       C 106 348, 144 298, 204 260
+       C 288 206, 398 192, 485 186 Z"
+    fill="#ffefe0"
+    opacity="0.72"
+  />
+  <path
+    d="M 106 525
+       C 112 628, 126 738, 168 848
+       C 148 742, 136 632, 126 525 Z"
+    fill="#ffefe0"
+    opacity="0.65"
+  />
+
+  <!-- Brilho da crista do Ramo Superior e Corpo da Antélice -->
+  <path
+    d="M 454 302
+       C 458 358, 432 442, 382 522
+       C 412 452, 438 368, 440 302 Z"
+    fill="#fff2e5"
+    opacity="0.78"
+  />
+  <path
+    d="M 578 452
+       C 508 488, 434 528, 372 578
+       C 428 522, 502 480, 578 452 Z"
+    fill="#fff2e5"
+    opacity="0.75"
+  />
+
+  <!-- Brilho do Antitrago (abaixo da borda da concha) -->
+  <path
+    d="M 452 992
+       C 496 978, 548 980, 594 1002
+       C 572 1022, 524 1024, 452 992 Z"
+    fill="#fff0e2"
+    opacity="0.75"
+  />
+
+  <!-- Brilho anterior do Trago e Tubérculo Supratrágico -->
+  <path
+    id="zone-tragus"
+    d="M 698 668
+       C 728 662, 746 692, 738 738
+       C 730 782, 742 818, 764 845
+       C 726 822, 704 778, 702 722
+       C 701 695, 698 678, 698 668 Z"
+    fill="#ffefe0"
+    opacity="0.78"
+  />
+
+  <!-- Sombra sub-lobular sobreposta na borda inferior direita para acabamento contínuo -->
+  <path
+    d="M 702 1259
+       C 786 1258, 852 1228, 888 1178
+       C 902 1158, 914 1130, 922 1098
+       C 896 1122, 872 1132, 854 1122
+       C 822 1212, 762 1254, 702 1259 Z"
+    fill="#eba383"
+    opacity="0.88"
+  />
+
+  <!-- 12. Linhas de Contorno Anatômico Nítidas (#8f6d52) — exatamente como no atlas médico -->
+  <!-- Contorno externo principal da Orelha (da raiz ascendente da hélice até a base anterior do lóbulo) -->
+  <path
+    d="M 682 292
+       C 618 238, 508 143, 372 143
+       C 228 143, 108 232, 70 324
+       C 52 368, 56 418, 66 474
+       C 78 538, 80 612, 86 688
+       C 94 780, 116 872, 174 958
+       C 232 1044, 312 1114, 424 1176
+       C 518 1228, 596 1260, 674 1260
+       C 760 1260, 822 1212, 854 1122"
+    stroke="#8f6d52"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="none"
+  />
+
+  <!-- Contorno interno da Hélice + Tubérculo de Darwin + Raiz da Hélice -->
+  <path
+    d="M 505 696
+       C 552 690, 592 650, 610 582
+       C 622 532, 622 470, 618 415
+       C 614 338, 545 248, 412 248
+       C 316 248, 232 294, 208 358
+       C 205 382, 204 408, 186 434
+       C 168 458, 158 480, 162 514
+       C 168 566, 188 632, 188 700
+       C 188 778, 212 868, 265 950
+       C 305 1012, 358 1054, 418 1066"
+    stroke="#9e775c"
+    stroke-width="3.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="none"
+  />
+
+  <!-- Contorno contínuo do Ramo Inferior da Antélice -> Parede da Concha -> Antitrago -> Incisura Intertrágica -> Trago -->
+  <path
+    d="M 620 446
+       C 545 486, 452 532, 392 588
+       C 332 645, 308 712, 312 782
+       C 316 855, 355 928, 422 958
+       C 462 975, 505 962, 550 964
+       C 592 966, 618 986, 662 988
+       C 722 990, 766 958, 764 908
+       C 762 872, 738 852, 716 822
+       C 696 794, 682 752, 684 705
+       C 686 672, 676 655, 660 656
+       C 646 657, 634 668, 624 685"
+    stroke="#8f6d52"
+    stroke-width="4.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="none"
+  />
+</svg>

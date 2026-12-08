@@ -1,0 +1,300 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1400" fill="none">
+  <defs>
+    <!-- Paleta anatômica consistente com ear_anterior.svg (Vista Posterior/Medial — Orelha Direita) -->
+    <!-- Olhando por trás da orelha direita: borda livre da hélice à direita (x ~ 935), inserção craniana/mastóidea à esquerda (x ~ 160..340) -->
+    <linearGradient id="postSkinBase" x1="880" y1="160" x2="180" y2="1240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde2c6" />
+      <stop offset="50%" stop-color="#fcd6b8" />
+      <stop offset="100%" stop-color="#fbcda9" />
+    </linearGradient>
+
+    <linearGradient id="mastoidAttachmentFade" x1="340" y1="680" x2="65" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7c2a0" stop-opacity="1" />
+      <stop offset="68%" stop-color="#fdd9bc" stop-opacity="0.94" />
+      <stop offset="100%" stop-color="#fee4ce" stop-opacity="0.80" />
+    </linearGradient>
+
+    <linearGradient id="posteriorSulcusGrad" x1="620" y1="275" x2="645" y2="965" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e3946f" stop-opacity="0.88" />
+      <stop offset="52%" stop-color="#df8d68" stop-opacity="0.90" />
+      <stop offset="100%" stop-color="#eea886" stop-opacity="0.55" />
+    </linearGradient>
+
+    <radialGradient id="eminenceCavumGrad" cx="465" cy="795" r="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffecdb" />
+      <stop offset="58%" stop-color="#fdd6b8" />
+      <stop offset="100%" stop-color="#f4ba97" />
+    </radialGradient>
+
+    <radialGradient id="eminenceCymbaGrad" cx="475" cy="515" r="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffe9d6" />
+      <stop offset="62%" stop-color="#fcd3b4" />
+      <stop offset="100%" stop-color="#f2b591" />
+    </radialGradient>
+
+    <linearGradient id="rolledPostHelixShadow" x1="835" y1="260" x2="695" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e59976" stop-opacity="0.72" />
+      <stop offset="65%" stop-color="#eba482" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#f4be9e" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+
+  <!-- 1. Sombra superior e inferior da inserção retroauricular/mastóidea (esquerda) -->
+  <path
+    d="M 448 198
+       C 382 205, 332 232, 294 270
+       C 305 284, 314 292, 324 296
+       C 368 258, 412 224, 458 202 Z"
+    fill="#eba484"
+  />
+  <path
+    d="M 282 1256
+       C 212 1255, 154 1232, 118 1185
+       C 132 1152, 142 1132, 148 1122
+       C 176 1205, 228 1248, 282 1256 Z"
+    fill="#eba383"
+  />
+
+  <!-- 2. Silhueta Externa Posterior (espelhamento geométrico exato da orelha direita vista por trás) -->
+  <path
+    id="zone-posterior-base"
+    d="M 444 199
+       C 322 212, 208 272, 164 378
+       C 136 446, 148 548, 138 648
+       C 128 748, 84 868, 64 988
+       C 54 1052, 68 1125, 112 1178
+       C 148 1222, 228 1260, 326 1260
+       C 404 1260, 482 1228, 576 1176
+       C 688 1114, 768 1044, 826 958
+       C 884 872, 906 780, 914 688
+       C 920 612, 922 538, 934 474
+       C 944 418, 948 368, 930 324
+       C 892 232, 772 143, 628 143
+       C 554 143, 494 168, 444 199 Z"
+    fill="url(#postSkinBase)"
+  />
+
+  <!-- Transição suave da região mastóidea/retroauricular à esquerda -->
+  <path
+    d="M 322 292
+       C 262 355, 232 465, 240 585
+       C 248 678, 205 790, 182 920
+       C 162 1032, 196 1168, 285 1245
+       C 212 1240, 168 1192, 146 1122
+       C 102 1152, 56 1085, 64 988
+       C 84 868, 128 748, 138 648
+       C 148 548, 136 446, 164 378
+       C 204 282, 298 225, 402 206 Z"
+    fill="url(#mastoidAttachmentFade)"
+    opacity="0.78"
+  />
+
+  <!-- 3. Sombra da Dobra Posterior da Hélice e Cauda da Hélice (borda direita) -->
+  <path
+    id="zone-posterior-helix-fold"
+    d="M 418 265
+       C 528 224, 678 226, 776 308
+       C 824 348, 842 412, 832 492
+       C 822 578, 816 675, 796 768
+       C 774 868, 722 958, 645 1028
+       C 618 1052, 594 1052, 588 1028
+       C 648 958, 698 868, 724 762
+       C 748 662, 756 565, 766 478
+       C 774 405, 754 348, 704 312
+       C 624 254, 508 248, 418 265 Z"
+    fill="url(#rolledPostHelixShadow)"
+  />
+
+  <!-- 4. Eminência da Fossa Triangular (relevo superior medial, ref. cartilagem_orelha.jpg) -->
+  <path
+    id="zone-eminence-triangular-fossa"
+    d="M 412 292
+       C 488 272, 568 302, 596 368
+       C 612 405, 594 448, 548 468
+       C 488 494, 416 492, 376 452
+       C 348 424, 358 312, 412 292 Z"
+    fill="#ffe6d1"
+    opacity="0.82"
+  />
+
+  <!-- 5. Sulco Posterior da Antélice (Sulco Hipotensor / Fossa Anti-hélica) -->
+  <path
+    id="zone-posterior-sulcus"
+    d="M 566 286
+       C 634 338, 676 438, 682 558
+       C 688 682, 668 818, 608 938
+       C 586 982, 552 998, 526 982
+       C 568 898, 602 785, 606 658
+       C 610 538, 588 428, 534 345
+       C 514 314, 536 276, 566 286 Z"
+    fill="url(#posteriorSulcusGrad)"
+  />
+
+  <!-- Ramo oblíquo superior do Sulco Posterior (entre Eminência da Fossa Triangular e Eminência da Cimba) -->
+  <path
+    d="M 604 452
+       C 538 466, 456 488, 378 525
+       C 368 506, 374 488, 392 478
+       C 464 446, 538 432, 598 428 Z"
+    fill="#e39570"
+    opacity="0.72"
+  />
+
+  <!-- 6. Eminência da Concha Cimba (cúpula superior convexa) -->
+  <path
+    id="zone-eminence-cymba"
+    d="M 382 518
+       C 456 482, 552 468, 598 498
+       C 624 515, 622 568, 586 592
+       C 528 618, 434 622, 368 594
+       C 342 582, 346 536, 382 518 Z"
+    fill="url(#eminenceCymbaGrad)"
+  />
+
+  <!-- 7. Sulco Transverso da Antélice (correspondente posterior do Ramo da Hélice) -->
+  <path
+    id="zone-transverse-sulcus"
+    d="M 346 598
+       C 424 618, 522 614, 598 586
+       C 604 602, 598 618, 582 626
+       C 508 648, 418 648, 344 624 Z"
+    fill="#de8c67"
+    opacity="0.80"
+  />
+
+  <!-- 8. Eminência da Cavidade da Concha (grande cúpula convexa inferior, ref. cartilagem_orelha.jpg) -->
+  <path
+    id="zone-eminence-cavum"
+    d="M 348 632
+       C 432 646, 542 636, 592 668
+       C 628 692, 626 815, 578 908
+       C 538 978, 442 998, 366 958
+       C 312 928, 298 835, 308 738
+       C 314 678, 326 638, 348 632 Z"
+    fill="url(#eminenceCavumGrad)"
+  />
+
+  <!-- 9. Sombra da Prega Retroauricular / Sulco Cefaloauricular (inserção no crânio à esquerda) -->
+  <path
+    id="zone-retroauricular-crease"
+    d="M 366 308
+       C 322 398, 298 532, 298 688
+       C 298 825, 322 938, 368 1018
+       C 342 1005, 308 925, 278 798
+       C 256 698, 264 538, 304 405
+       C 322 346, 344 318, 366 308 Z"
+    fill="#dc8a65"
+    opacity="0.78"
+  />
+
+  <!-- Fissura Antitrago-Helicina posterior (entalhe cartilaginoso inferior acima do lóbulo, ref. cartilagem_orelha.jpg) -->
+  <path
+    d="M 526 982
+       C 556 998, 582 1016, 604 1044
+       C 582 1054, 554 1036, 518 1006 Z"
+    fill="#de8d68"
+    opacity="0.75"
+  />
+
+  <!-- Volume suave do Lóbulo Posterior -->
+  <path
+    d="M 445 1052
+       C 405 1075, 392 1136, 422 1194
+       C 362 1224, 262 1218, 202 1148
+       C 168 1108, 155 1038, 188 978
+       C 222 1018, 288 1038, 362 1028
+       C 402 1022, 426 1035, 445 1052 Z"
+    fill="#f5be9d"
+    opacity="0.46"
+  />
+
+  <!-- Brilhos Especulares Posteriores (Hélice posterior, Eminência da Escafa e Eminência da Concha) -->
+  <path
+    d="M 515 186
+       C 608 162, 732 182, 822 248
+       C 878 288, 908 342, 912 398
+       C 894 348, 856 298, 796 260
+       C 712 206, 602 192, 515 186 Z"
+    fill="#ffefe0"
+    opacity="0.72"
+  />
+  <path
+    d="M 894 525
+       C 888 628, 874 738, 832 848
+       C 852 742, 864 632, 874 525 Z"
+    fill="#ffefe0"
+    opacity="0.65"
+  />
+  <path
+    d="M 445 695
+       C 495 685, 535 728, 528 798
+       C 522 862, 472 908, 418 898
+       C 458 878, 488 832, 492 778
+       C 495 732, 475 704, 445 695 Z"
+    fill="#fff3e8"
+    opacity="0.68"
+  />
+
+  <!-- Sombra sub-lobular inferior esquerda para acabamento contínuo -->
+  <path
+    d="M 298 1259
+       C 214 1258, 148 1228, 112 1178
+       C 98 1158, 86 1130, 78 1098
+       C 104 1122, 128 1132, 146 1122
+       C 178 1212, 238 1254, 298 1259 Z"
+    fill="#eba383"
+    opacity="0.88"
+  />
+
+  <!-- 10. Linhas de Contorno Anatômico Nítidas (#8f6d52) -->
+  <!-- Contorno externo principal da Orelha Posterior -->
+  <path
+    d="M 318 292
+       C 382 238, 492 143, 628 143
+       C 772 143, 892 232, 930 324
+       C 948 368, 944 418, 934 474
+       C 922 538, 920 612, 914 688
+       C 906 780, 884 872, 826 958
+       C 768 1044, 688 1114, 576 1176
+       C 482 1228, 404 1260, 326 1260
+       C 240 1260, 178 1212, 146 1122"
+    stroke="#8f6d52"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="none"
+  />
+
+  <!-- Contorno da Margem Enrolada Posterior da Hélice -->
+  <path
+    d="M 442 256
+       C 548 228, 688 238, 778 314
+       C 824 352, 840 415, 830 495
+       C 820 580, 814 676, 794 768
+       C 772 866, 722 954, 646 1024"
+    stroke="#9e775c"
+    stroke-width="3.5"
+    stroke-linecap="round"
+    fill="none"
+  />
+
+  <!-- Linha da Prega Retroauricular (junção cefaloauricular à esquerda) -->
+  <path
+    d="M 358 312
+       C 312 405, 290 542, 292 692
+       C 294 826, 318 938, 366 1018"
+    stroke="#9a7459"
+    stroke-width="3.6"
+    stroke-linecap="round"
+    fill="none"
+  />
+
+  <!-- Eixo sutil do Sulco Transverso e Sulco Posterior -->
+  <path
+    d="M 352 612 C 428 632, 518 628, 590 604"
+    stroke="#a67c60"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    fill="none"
+  />
+</svg>
